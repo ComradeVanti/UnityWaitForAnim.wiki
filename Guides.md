@@ -1,4 +1,3 @@
-# Guides
 On this page you will find a few common usages.
 ## Start an animation and wait for it to finish
 If you want to wait for an animation to stop playing, you can use `WaitForAnimationToFinish`.
